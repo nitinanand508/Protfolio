@@ -1,0 +1,43 @@
+{
+  "name": "ashish-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "server": "node server.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .js,.jsx",
+    "start": "node api/chat.js"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.0.16",
+    "@react-three/drei": "^9.81.1",
+    "@react-three/fiber": "^8.4.0",
+    "axios": "^1.4.0",
+    "body-parser": "^1.20.2",
+    "classnames": "^2.3.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "framer-motion": "^10.12.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^4.10.1",
+    "react-scroll": "^1.8.9",
+    "react-tsparticles": "^2.9.3",
+    "three": "^0.163.0",
+    "tsparticles": "^2.9.3",
+    "vite": "^7.3.1",
+    "@vitejs/plugin-react": "^4.0.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.13",
+    "eslint": "^8.34.0",
+    "eslint-config-prettier": "^8.6.0",
+    "eslint-plugin-react": "^7.33.1",
+    "postcss": "^8.4.21",
+    "prettier": "^2.8.8",
+    "tailwindcss": "^3.3.2"
+  }
+}
