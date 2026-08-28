@@ -16,7 +16,7 @@ export default function Navbar() {
   return (
     <nav className="fixed w-full z-50 bg-background bg-opacity-60 backdrop-blur-md">
       <div className="max-w-7xl mx-auto flex items-center justify-between p-4">
-        <div className="text-xl font-bold cursor-pointer">Ashish Kumar</div>
+        <div className="text-xl font-bold cursor-pointer">Nitin Anand</div>
         <div className="hidden md:flex space-x-6">
           {items.map((item) => (
             <Link

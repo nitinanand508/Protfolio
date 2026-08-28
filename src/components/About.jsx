@@ -14,9 +14,7 @@ export default function About() {
     'Data Structures',
     'GEN-AI',
     'Linux',
-    'Numpy',
-    'Pandas',
-    'Scikit-learn'
+    'Git',
   ];
 
   return (

@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const BASE = 'https://api.github.com';
-const USER = 'aashishh4323';
+const USER = 'nitinanand508';
 
 export async function fetchRepos() {
   try {

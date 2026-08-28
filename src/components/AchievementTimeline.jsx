@@ -2,18 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const data = [
-  {
-    date: '2023',
-    title: 'NMIET Hackathon – Top 5 Finalist'
-  },
-  {
-    date: '2023',
-    title: 'GITA Hackathon – Best Innovation Award'
-  },
-  {
-    date: '2024',
-    title: 'IEEE Conference Project Showcase'
-  }
+  { date: '2024–Present', title: 'B.Tech in Computer Science and Engineering, NIST University' },
 ];
 
 export default function AchievementTimeline() {

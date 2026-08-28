@@ -29,18 +29,18 @@ export default function Contact() {
       <div className="bg-accent bg-opacity-50 backdrop-blur-md p-8 rounded-lg flex flex-col space-y-6">
         <div className="flex items-center space-x-4">
           <FaEnvelope />
-          <a href="mailto:ashishkeshri4323@gmail.com" className="hover:text-primary">
-            ashishkeshri4323@gmail.com
+          <a href="mailto:nitinanand508@gmail.com" className="hover:text-primary">
+            nitinanand508@gmail.com
           </a>
         </div>
         <div className="flex items-center space-x-4">
           <FaPhone />
-          <span>+91 9263012471</span>
+          <span>+91 7562811641</span>
         </div>
         <div className="flex items-center space-x-4">
           <FaGithub />
-          <a href="https://github.com/aashishh4323" target="_blank" rel="noreferrer" className="hover:text-primary">
-            github.com/aashishh4323
+          <a href="https://github.com/nitinanand508" target="_blank" rel="noreferrer" className="hover:text-primary">
+            github.com/nitinanand508
           </a>
         </div>
         <form onSubmit={handleSubmit} className="flex flex-col space-y-4">

@@ -22,7 +22,7 @@ export default function Hero() {
           transition={{ delay: 0.2, duration: 0.8 }}
           className="text-5xl md:text-7xl font-bold"
         >
-          Ashish Kumar
+        Nitin Anand
         </motion.h1>
         <motion.p
           initial={{ opacity: 0 }}
